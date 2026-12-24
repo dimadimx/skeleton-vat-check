@@ -6,7 +6,7 @@
 		"tigron/skeleton-object": "*",
 		"tigron/skeleton-transaction": "*",
 		"tigron/skeleton-migrate": "*",
-		"guzzlehttp/guzzle": "^7.2"
+		"guzzlehttp/guzzle": "^7.2 || ^8.0"
 	},
 	"license": "MIT",
 	"authors": [
